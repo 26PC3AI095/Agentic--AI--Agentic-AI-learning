@@ -1,13 +1,11 @@
-# Simple Agentic AI Agent
-# This agent can plan and take action based on user input
+# Agentic AI Learning
 
-def simple_agent(task):
-    print(f"Task received: {task}")
-    print("Step 1: Understanding the task...")
-    print("Step 2: Planning steps...")
-    print("Step 3: Executing the task...")
-    return f"Task '{task}' completed successfully!"
+Learning Agentic AI by solving problems and building small agents.
 
-# Example
-result = simple_agent("Calculate 10 + 20")
-print(result)
+## What I am learning
+- How AI agents think and plan
+- How agents take actions
+- Building simple agents in Python
+
+## Projects
+- Simple Agentic AI Agent - agentic.py
